@@ -1,0 +1,224 @@
+.prl-page-card {
+  border-radius: 22px;
+  border: 1px solid rgba(21, 35, 52, 0.14);
+  background:
+    radial-gradient(circle at top right, rgba(135, 216, 208, 0.22), transparent 36%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.95), rgba(244, 250, 255, 0.93));
+  padding: clamp(1rem, 3vw, 2rem);
+  box-shadow: 0 20px 36px rgba(21, 35, 52, 0.11);
+}
+
+.prl-kicker {
+  margin: 0;
+  color: #0f6f62;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.prl-page-card h1 {
+  margin: 0.45rem 0 0;
+  color: #18283a;
+  font-size: clamp(1.6rem, 3.1vw, 2.35rem);
+}
+
+.prl-subtitle {
+  margin-top: 0.75rem;
+  color: #3b566f;
+  max-width: 68ch;
+  line-height: 1.6;
+}
+
+.prl-frame {
+  margin-top: 1rem;
+  border: 1px solid rgba(16, 74, 107, 0.2);
+  border-radius: 16px;
+  background: rgba(245, 251, 255, 0.92);
+  padding: 0.9rem;
+  transition: transform 250ms ease, box-shadow 250ms ease, background-color 250ms ease;
+}
+
+.prl-nav {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.7rem;
+}
+
+.prl-nav-item {
+  border: 1px solid rgba(17, 75, 110, 0.25);
+  border-radius: 999px;
+  padding: 0.35rem 0.68rem;
+  color: #28506a;
+  background: rgba(255, 255, 255, 0.88);
+  font-weight: 620;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.prl-nav-item.active {
+  background: linear-gradient(135deg, #0f6f62, #0d8a79);
+  color: #f4fffd;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(11, 110, 97, 0.3);
+}
+
+.prl-frame h2 {
+  margin: 0;
+  color: #193953;
+  font-size: 1.12rem;
+}
+
+.prl-frame > p {
+  margin-top: 0.45rem;
+  color: #32516d;
+}
+
+.prl-frame.pulse {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(22, 84, 122, 0.16);
+  background: rgba(234, 248, 255, 0.97);
+}
+
+.prl-frame.remounting {
+  box-shadow: 0 0 0 2px rgba(255, 130, 92, 0.33), 0 14px 24px rgba(153, 67, 42, 0.14);
+}
+
+.prl-stats {
+  margin-top: 0.6rem;
+  border: 1px dashed rgba(21, 90, 130, 0.32);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.82);
+  padding: 0.65rem;
+}
+
+.prl-stats p {
+  margin: 0.22rem 0;
+  color: #264962;
+}
+
+.prl-actions {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.prl-actions button {
+  border: 1px solid rgba(13, 105, 93, 0.28);
+  border-radius: 10px;
+  background: #fff;
+  padding: 0.52rem 0.72rem;
+  color: #11423e;
+  font: inherit;
+  font-weight: 650;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+.prl-actions button:hover {
+  background: rgba(150, 230, 219, 0.35);
+  transform: translateY(-1px);
+}
+
+.prl-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  background: rgba(235, 241, 244, 0.85);
+  color: #5d707c;
+}
+
+.prl-impact-note {
+  margin-top: 0.7rem;
+  border-left: 4px solid rgba(17, 91, 131, 0.38);
+  border-radius: 8px;
+  background: rgba(236, 247, 255, 0.78);
+  padding: 0.62rem 0.7rem;
+}
+
+.prl-impact-note.paused {
+  border-left-color: rgba(204, 109, 39, 0.55);
+  background: rgba(255, 243, 233, 0.82);
+}
+
+.prl-impact-note p {
+  margin: 0.24rem 0;
+  color: #2a4f67;
+  line-height: 1.5;
+}
+
+.prl-legend {
+  margin-top: 0.75rem;
+  border-left: 4px solid rgba(18, 109, 97, 0.42);
+  padding-left: 0.7rem;
+}
+
+.prl-legend p {
+  margin: 0;
+  color: #1e4e58;
+}
+
+.prl-legend ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1rem;
+  color: #2a4d67;
+  line-height: 1.55;
+}
+
+.prl-child-wrap {
+  margin-top: 0.85rem;
+  animation: child-in 420ms ease;
+}
+
+.prl-card {
+  border: 1px solid rgba(34, 95, 128, 0.28);
+  border-radius: 12px;
+  background: #fff;
+  padding: 0.72rem;
+}
+
+.prl-card h3 {
+  margin: 0;
+  color: #163951;
+}
+
+.prl-card p {
+  margin: 0.38rem 0 0;
+  color: #2f536e;
+}
+
+.prl-back-link {
+  display: inline-block;
+  margin-top: 1.05rem;
+  text-decoration: none;
+  color: #10263c;
+  font-weight: 750;
+  border: 1px solid rgba(16, 38, 60, 0.2);
+  border-radius: 10px;
+  padding: 0.56rem 0.82rem;
+}
+
+.prl-back-link:hover {
+  background: rgba(128, 206, 196, 0.2);
+}
+
+@keyframes child-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 760px) {
+  .prl-actions {
+    flex-direction: column;
+  }
+
+  .prl-actions button {
+    width: 100%;
+  }
+}

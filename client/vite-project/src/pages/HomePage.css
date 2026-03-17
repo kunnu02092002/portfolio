@@ -1,0 +1,26 @@
+.home-hero {
+  margin-bottom: 1rem;
+}
+
+.home-kicker {
+  margin: 0;
+  color: #8b4a16;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.home-title {
+  margin: 0.35rem 0 0;
+  color: #172637;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.02;
+}
+
+.home-subtitle {
+  margin: 0.7rem 0 0;
+  max-width: 62ch;
+  color: #596b81;
+  line-height: 1.7;
+}

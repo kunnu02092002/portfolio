@@ -1,0 +1,121 @@
+.modern-nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  padding: 0.9rem 1rem;
+  background: linear-gradient(180deg, rgba(251, 247, 239, 0.96), rgba(251, 247, 239, 0.72));
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(41, 52, 67, 0.12);
+}
+
+.modern-nav {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.modern-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: #16202e;
+  font-family: 'Avenir Next', 'Futura', 'Trebuchet MS', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.modern-brand-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff8f3f, #f05b45);
+  box-shadow: 0 0 0 8px rgba(255, 143, 63, 0.15);
+}
+
+.modern-menu-button {
+  display: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.45rem;
+  background: rgba(22, 32, 46, 0.08);
+}
+
+.modern-menu-button span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 4px 0;
+  background: #243247;
+}
+
+.modern-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.modern-nav-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: #2f3c50;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  font-family: 'Avenir Next', 'Gill Sans', sans-serif;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.modern-nav-link:hover {
+  background: rgba(255, 143, 63, 0.18);
+  color: #1a2230;
+  transform: translateY(-1px);
+}
+
+.modern-nav-link-active {
+  background: linear-gradient(135deg, #ffe1c7, #ffd3a7);
+  color: #1a2230;
+  box-shadow: 0 8px 20px rgba(255, 143, 63, 0.23);
+}
+
+.modern-nav-link-muted {
+  color: #73839a;
+}
+
+@media (max-width: 820px) {
+  .modern-menu-button {
+    display: inline-block;
+  }
+
+  .modern-nav-links {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    right: 1rem;
+    left: 1rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.4rem;
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid rgba(41, 52, 67, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 20px 36px rgba(22, 32, 46, 0.16);
+    padding: 0.65rem;
+  }
+
+  .modern-nav-links.open {
+    display: flex;
+  }
+
+  .modern-nav-link {
+    width: 100%;
+    border-radius: 10px;
+    padding: 0.7rem 0.8rem;
+  }
+}

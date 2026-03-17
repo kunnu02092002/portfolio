@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="K favicon">
+  <defs>
+    <linearGradient id="kGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9a44" />
+      <stop offset="1" stop-color="#ff4e50" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#101826" />
+  <path d="M22 16V48" stroke="url(#kGrad)" stroke-width="8" stroke-linecap="round" />
+  <path d="M40 18L24 31" stroke="url(#kGrad)" stroke-width="8" stroke-linecap="round" />
+  <path d="M42 46L24 33" stroke="url(#kGrad)" stroke-width="8" stroke-linecap="round" />
+</svg>
